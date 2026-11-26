@@ -1,0 +1,19 @@
+# Большие бинарные дампы, образы, донорские архивы и артефакты сборки
+stock_dump/
+donor/
+work/
+tai-monitor-apk/
+**/__pycache__/
+*.pyc
+*.img
+*.bin
+*.tar
+*.tar.*
+*.apk
+*.ko
+*.so
+*.o
+*.class
+*.dex
+*.keystore
+local.properties
